@@ -1,0 +1,27 @@
+*{box-sizing:border-box}
+:root{font-family:Arial,sans-serif;color:#1f2937;background:#f3f6fb}
+body{margin:0;min-height:100vh;background:#f3f6fb;transition:background .25s,color .25s}
+.container{width:min(960px,92%);margin:36px auto;background:#fff;padding:28px;border-radius:16px;box-shadow:0 8px 28px #0f172a12}
+h1{margin-top:0;color:#2457a6}
+p{line-height:1.6}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px}
+nav a,.btn,button{display:inline-block;border:0;border-radius:8px;padding:10px 15px;background:#2563eb;color:#fff;text-decoration:none;cursor:pointer;font-size:15px}
+nav a:hover,.btn:hover,button:hover{background:#1d4ed8}
+input{padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;max-width:100%}
+.output{margin-top:18px;padding:14px;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;min-height:48px;white-space:pre-wrap}
+.demo-box{padding:18px;border:2px dashed #94a3b8;border-radius:10px;margin:18px 0}
+.small{color:#64748b;font-size:14px}
+.dark-mode{background:#111827;color:#f9fafb}
+.dark-mode .container{background:#1f2937;color:#f9fafb}
+.dark-mode h1{color:#93c5fd}
+.dark-mode .output{background:#172554;border-color:#1d4ed8;color:#eff6ff}
+.pagination{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+.pagination button{padding:8px 12px}
+.pagination button.active{background:#0f172a}
+.item-list{padding-left:24px;line-height:1.9}
+#draggable{position:relative;width:150px;padding:20px;text-align:center;background:#f59e0b;color:#111827;border-radius:10px;cursor:grab;touch-action:none;user-select:none}
+#moving-box{width:100px;height:100px;background:#2563eb;border-radius:12px;margin:20px auto;transition:transform .08s}
+.parallax-hero{height:240px;display:flex;align-items:center;justify-content:center;color:white;font-size:28px;font-weight:bold;border-radius:12px;background:linear-gradient(120deg,#0f172a,#2563eb);background-position:center;background-size:cover;will-change:transform}
+.spacer{height:500px}
+label{display:block;margin:12px 0 6px}
+@media(max-width:600px){.container{padding:18px;margin:16px auto}h1{font-size:24px}}
